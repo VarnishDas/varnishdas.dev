@@ -11,7 +11,7 @@ export const projects = [
     id: "relay",
     title: "Relay",
     description:
-      "a desktop app and cli that takes a software ticket to a merged pull request with ai coding agents, and leaves the decision to merge with you.",
+      "give your coding agents a ticket. relay puts every commit through independent review, routes the fixes and merges the verified change when authorized.",
     href: "https://relay.varnishdas.dev",
     featured: true,
   },
