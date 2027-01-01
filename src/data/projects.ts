@@ -8,6 +8,14 @@ export interface Project {
 
 export const projects = [
   {
+    id: "relay",
+    title: "Relay",
+    description:
+      "a desktop app and cli that takes a software ticket to a merged pull request with ai coding agents, and leaves the decision to merge with you.",
+    href: "https://relay.varnishdas.dev",
+    featured: true,
+  },
+  {
     id: "f1-points-calculator",
     title: "F1 Points Calculator",
     description:
