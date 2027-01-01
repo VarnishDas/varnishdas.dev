@@ -462,14 +462,8 @@ a:hover {
 
 .project-card:hover,
 .project-card:focus-visible {
-  border-color: var(--color-accent);
   background: var(--color-bg-soft);
   text-decoration: none;
-}
-
-.project-card--f1-points-calculator:hover,
-.project-card--f1-points-calculator:focus-visible {
-  border-color: transparent;
 }
 
 .project-card__header {
